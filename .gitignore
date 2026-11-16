@@ -1,0 +1,24 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Secrets
+.env
+# Thingi10K models (~29 GB) are not versioned
+dataset/
+raw/
+*.pth
+!weights/*.pth
+*.onnx

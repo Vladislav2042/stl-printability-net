@@ -1,0 +1,8 @@
+﻿numpy>=1.26
+torch>=2.1
+trimesh>=4.0
+open3d>=0.18
+tqdm>=4.66
+requests>=2.31
+# Thingi10K dataset API (https://github.com/thingi10k/thingi10k)
+thingi10k>=0.1
