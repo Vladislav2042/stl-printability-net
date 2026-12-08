@@ -1,5 +1,7 @@
 # STL Printability Classifier (PointNet)
 
+**English** | [Русский](README.ru.md)
+
 A neural-network check for whether a 3D model can actually be manufactured: the network takes a mesh
 (an `.stl` file) and predicts **printable / non-printable** in the additive-manufacturing sense —
 i.e. whether the part is a valid, manufacturable solid rather than a broken shell.
